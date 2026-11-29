@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T08:01:11.387Z",
+ "generatedAt": "2026-11-29T07:39:02.286Z",
  "runId": "r-20261109-1519-27da",
  "mode": "official",
  "runCreatedAt": "2026-11-09T15:19:21.163Z",
@@ -660,12 +660,12 @@
    "calibrations": 32
   },
   "mainnet": {
-   "total": 951,
+   "total": 963,
    "byKind": {
-    "lesson": 610,
-    "calibration": 124,
+    "lesson": 613,
+    "calibration": 125,
     "smoke": 1,
-    "forecast": 216
+    "forecast": 224
    },
    "byNamespace": {
     "tuition.r-20261105-0945-7e44.lessons": 19,
@@ -683,9 +683,9 @@
     "tuition.r-20261109-1519-27da.lessons": 175,
     "tuition.r-20261109-1519-27da.calibration": 32,
     "tuition.smoke": 1,
-    "tuition.live.forecasts": 216,
-    "tuition.live.lessons": 71,
-    "tuition.live.calibration": 20
+    "tuition.live.forecasts": 224,
+    "tuition.live.lessons": 74,
+    "tuition.live.calibration": 21
    }
   }
  },

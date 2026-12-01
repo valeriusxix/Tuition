@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-30T08:37:15.195Z",
+ "generatedAt": "2026-12-01T16:17:36.796Z",
  "runId": "r-20261109-1519-27da",
  "agentId": "084487542e2bd6ec8eaf71edd877904d72858e4385b590514b993d40bc7c5907",
  "accountId": "0x5c5969045495377ceb3ad60a5e6be9c240c5daca384f057c4845dbb4981a22ea",
  "relayer": {
   "url": "https://relayer.memory.walrus.xyz",
-  "checkedAt": "2026-11-30T08:33:16.844Z",
+  "checkedAt": "2026-12-01T16:13:37.224Z",
   "health": {
    "status": "ok",
    "version": "0.1.0",
@@ -65,10 +65,10 @@
  },
  "blobs": {
   "aggregator": "https://aggregator.walrus-mainnet.walrus.space",
-  "checked": 526,
-  "ok": 526,
+  "checked": 537,
+  "ok": 537,
   "failed": 0,
-  "totalBytes": 470542,
+  "totalBytes": 480047,
   "rows": [
    {
     "blobId": "jg8rwGuE5YYE3JJgyhliiKDxvHwyxMYjWcqAxUiwMM8",
@@ -4803,6 +4803,105 @@
     "bytes": 799,
     "sha256": "71133ad48b2dc8f05dd52f8dc90c6f099fc810cb363b07f7b92ea13312891f3d",
     "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/OSR6bI-SWQJ0QB7L2-rd3Mpoq-G3h3p3lG8wZvNS9XU"
+   },
+   {
+    "blobId": "P4BHxqR2CetcRCJ-eqrFk8PD8vZRhpOOqvxV74pwY60",
+    "kind": "lesson",
+    "namespace": "tuition.live.lessons",
+    "status": 200,
+    "bytes": 938,
+    "sha256": "ce0e087a645e225162cfb1ccb60022bdbf1f0c3966f590836b290f416606837f",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/P4BHxqR2CetcRCJ-eqrFk8PD8vZRhpOOqvxV74pwY60"
+   },
+   {
+    "blobId": "GA7axKMisGiY-IEPNDjBJamJjvpdN_Huu4vxSJD1-O4",
+    "kind": "lesson",
+    "namespace": "tuition.live.lessons",
+    "status": 200,
+    "bytes": 925,
+    "sha256": "0d447c03ba4a5d851f4f8205b1e60b6502a551984fa866aadff1f38f0efe069f",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/GA7axKMisGiY-IEPNDjBJamJjvpdN_Huu4vxSJD1-O4"
+   },
+   {
+    "blobId": "rdr2vHe7GYL4is58z3UU4AM6buuLYj3TUzN8p-dDeWA",
+    "kind": "calibration",
+    "namespace": "tuition.live.calibration",
+    "status": 200,
+    "bytes": 995,
+    "sha256": "4bfa30dd71fd88f5173a56625e1ee6259c3f9cbbda6aadee5be48eb622d6d06a",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/rdr2vHe7GYL4is58z3UU4AM6buuLYj3TUzN8p-dDeWA"
+   },
+   {
+    "blobId": "EZ1BUEsUu4mD4bO9KfEXOpMu4jT9oRLVxX9NHG0Z9po",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 917,
+    "sha256": "781fbf65b677b7b006603077798e0835edb972d7c983d2d545837d0eed6118cc",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/EZ1BUEsUu4mD4bO9KfEXOpMu4jT9oRLVxX9NHG0Z9po"
+   },
+   {
+    "blobId": "QrzlinWxrcadYUeXpULEgGKjok5sQ1xVualKOBq7R5I",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 816,
+    "sha256": "29012eb7ff3943ee686d666b82bda17bc2e7a1a9e6079a2bbc2da21cd0507dd4",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/QrzlinWxrcadYUeXpULEgGKjok5sQ1xVualKOBq7R5I"
+   },
+   {
+    "blobId": "Ps2q6hkY__HyXrUX_it6PMLovY_2FFU8KpNTexIMNjE",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 745,
+    "sha256": "d10a10e0d201386488b284e8854ec087485f0fef3fba5785e0b98e2791b312f5",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/Ps2q6hkY__HyXrUX_it6PMLovY_2FFU8KpNTexIMNjE"
+   },
+   {
+    "blobId": "Dtifr2YGk2u3ps6Mp1phQhHaCmm_B7lCWNG05ZcQwDI",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 902,
+    "sha256": "64e2eadf33a9d53d1aebfebca04a21f8f3e46db2b67d4a2a471436c935e7420e",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/Dtifr2YGk2u3ps6Mp1phQhHaCmm_B7lCWNG05ZcQwDI"
+   },
+   {
+    "blobId": "Hsr-16B_Pq7mnzAsqf4c6HiXIWaGtKBKpMdKdI3FpOE",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 877,
+    "sha256": "6997b5aed7e5af39ce6c084362ae121cda38888ee2fd923791b2af1c0e88b351",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/Hsr-16B_Pq7mnzAsqf4c6HiXIWaGtKBKpMdKdI3FpOE"
+   },
+   {
+    "blobId": "nv5HBt6ZxJt-DtAVP06f7bg4Ho16dLrdA7v5xggKYB0",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 768,
+    "sha256": "d5e987f37d991a711ad40160ec39b1ef1da4c51d3698b3a8fd1216871a0a7f71",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/nv5HBt6ZxJt-DtAVP06f7bg4Ho16dLrdA7v5xggKYB0"
+   },
+   {
+    "blobId": "dCp_Nj30YjyruuhuBnF5UHJBqFLJHDsCFl2i731pixU",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 812,
+    "sha256": "03a31d9c0dbddfbd2c24940edc14bee1e7a19065de8f9c4bcd55b85db613c33e",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/dCp_Nj30YjyruuhuBnF5UHJBqFLJHDsCFl2i731pixU"
+   },
+   {
+    "blobId": "ZoSYzlHsYI0eAGdEeSxBWjrsKo80gQ-GMIVJ72-Mrtg",
+    "kind": "forecast",
+    "namespace": "tuition.live.forecasts",
+    "status": 200,
+    "bytes": 810,
+    "sha256": "b581904dcdb024d0ab79e5bcaccd0c0e38ba13ee83e994adca02cafc55056d31",
+    "url": "https://aggregator.walrus-mainnet.walrus.space/v1/blobs/ZoSYzlHsYI0eAGdEeSxBWjrsKo80gQ-GMIVJ72-Mrtg"
    }
   ]
  },
@@ -4814,7 +4913,7 @@
     "blobId": "sPERu7h4ymXrwQZN7HSUObDNiS0ymuK1jT8eM5kmxZg",
     "questionId": "DIRECTION-SOL-2026-03-16",
     "topBlobId": "sPERu7h4ymXrwQZN7HSUObDNiS0ymuK1jT8eM5kmxZg",
-    "distance": 0.12140372420427925,
+    "distance": 0.11907749911779408,
     "matched": true
    },
    {
@@ -4828,18 +4927,18 @@
     "blobId": "ScY8F-LMiOt2z8yMufOiUCSf71ktYJKB3b1c-AVEFmg",
     "questionId": "BREAKOUT-BTC-2026-04-06",
     "topBlobId": "ScY8F-LMiOt2z8yMufOiUCSf71ktYJKB3b1c-AVEFmg",
-    "distance": 0.11811778873238121,
+    "distance": 0.11772815843811923,
     "matched": true
    }
   ]
  },
  "counts": {
-  "total": 974,
+  "total": 986,
   "byKind": {
-   "lesson": 615,
-   "calibration": 126,
+   "lesson": 618,
+   "calibration": 127,
    "smoke": 1,
-   "forecast": 232
+   "forecast": 240
   },
   "byNamespace": {
    "tuition.r-20261105-0945-7e44.lessons": 19,
@@ -4857,9 +4956,9 @@
    "tuition.r-20261109-1519-27da.lessons": 175,
    "tuition.r-20261109-1519-27da.calibration": 32,
    "tuition.smoke": 1,
-   "tuition.live.forecasts": 232,
-   "tuition.live.lessons": 76,
-   "tuition.live.calibration": 22
+   "tuition.live.forecasts": 240,
+   "tuition.live.lessons": 79,
+   "tuition.live.calibration": 23
   }
  }
 }

@@ -16324,7 +16324,8 @@
      "trend": "down",
      "volRegime": "low",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 1
    },
    "forecast": {
     "questionId": "BREAKOUT-BTC-2026-11-29",
@@ -16374,7 +16375,15 @@
     "createdAt": "2026-11-30T08:32:03.222Z"
    },
    "blobId": "Dtifr2YGk2u3ps6Mp1phQhHaCmm_B7lCWNG05ZcQwDI",
-   "committedAt": "2026-11-30T08:32:40.790Z"
+   "committedAt": "2026-11-30T08:32:40.790Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z",
+   "lesson": {
+    "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-BTC-2026-11-29|type=BREAKOUT|regime=down/low/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, low volatility, volatility contracting): After a steep drawdown, quiet recent closes (volRatio near 0.5) can hide wide intraday ranges and fat-tail downside. I shouldn't discount vol30 for low vol7 in a down trend; the breakout barrier was easily reachable and I underweighted it. Applies when trend down, volRatio<0.6, drawdown30>20%, ret30<-15%, lastRange well above vol7, barrier about 5% over 7 days. Next time, raise my P(YES) by about 0.15.",
+    "adjustment": "raise",
+    "magnitude": 0.15,
+    "model": "anthropic/claude-sonnet-5.5",
+    "blobId": "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ"
+   }
   },
   {
    "question": {
@@ -16399,7 +16408,8 @@
      "trend": "down",
      "volRegime": "low",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 1
    },
    "forecast": {
     "questionId": "BREAKOUT-ETH-2026-11-29",
@@ -16451,7 +16461,8 @@
     "createdAt": "2026-11-30T08:32:02.320Z"
    },
    "blobId": "Ps2q6hkY__HyXrUX_it6PMLovY_2FFU8KpNTexIMNjE",
-   "committedAt": "2026-11-30T08:32:34.712Z"
+   "committedAt": "2026-11-30T08:32:34.712Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z"
   },
   {
    "question": {
@@ -16476,7 +16487,8 @@
      "trend": "down",
      "volRegime": "low",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 1
    },
    "forecast": {
     "questionId": "BREAKOUT-SOL-2026-11-29",
@@ -16528,7 +16540,15 @@
     "createdAt": "2026-11-30T08:32:29.218Z"
    },
    "blobId": "nv5HBt6ZxJt-DtAVP06f7bg4Ho16dLrdA7v5xggKYB0",
-   "committedAt": "2026-11-30T08:32:57.352Z"
+   "committedAt": "2026-11-30T08:32:57.352Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z",
+   "lesson": {
+    "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SOL-2026-11-29|type=BREAKOUT|regime=down/low/contracting|sim=2026-12-06|adj=raise|mag=0.12]\nLESSON (BREAKOUT, downtrend, low volatility, volatility contracting): In a persistent downtrend with deep drawdown (~27%), a calm vol7 and contracting volatility (volRatio ~0.57) did not mean safety; wide daily ranges and a steady slide preceded a sudden crash. I should trust vol30 and range over vol7 and not underprice breakouts. Applies when trend down, volRatio<0.7, drawdown30>20%, smaSlope20 strongly negative, lastRange>4%, vol30>3%. Next time, raise my P(YES) by about 0.12.",
+    "adjustment": "raise",
+    "magnitude": 0.12,
+    "model": "anthropic/claude-sonnet-5.5",
+    "blobId": "dmswqrOQ5qjByn4A4kyqgwjZJOB-O_D-jQIpMgfZZ6Q"
+   }
   },
   {
    "question": {
@@ -16553,7 +16573,8 @@
      "trend": "down",
      "volRegime": "normal",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 1
    },
    "forecast": {
     "questionId": "BREAKOUT-SUI-2026-11-29",
@@ -16606,7 +16627,15 @@
     "createdAt": "2026-11-30T08:32:47.970Z"
    },
    "blobId": "ZoSYzlHsYI0eAGdEeSxBWjrsKo80gQ-GMIVJ72-Mrtg",
-   "committedAt": "2026-11-30T08:33:16.070Z"
+   "committedAt": "2026-11-30T08:33:16.070Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z",
+   "lesson": {
+    "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SUI-2026-11-29|type=BREAKOUT|regime=down/normal/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, normal volatility, volatility contracting): When a steep downtrend (ret30 near -27%, drawdown30 >30%) shows vol7 well below vol30, I shouldn't trust the calm week. Wide daily ranges and a sustained slide make 11% touches likely, and downside tail breaks came with a sudden crash. I should lean toward YES. Applies when trend down, drawdown30 >25%, volRatio <0.8, lastRange >4%, barriers ~11% away, 7-day horizon. Next time, raise my P(YES) by about 0.15.",
+    "adjustment": "raise",
+    "magnitude": 0.15,
+    "model": "anthropic/claude-sonnet-5.5",
+    "blobId": "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM"
+   }
   },
   {
    "question": {
@@ -16630,7 +16659,8 @@
      "trend": "down",
      "volRegime": "low",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 0
    },
    "forecast": {
     "questionId": "DIRECTION-BTC-2026-11-29",
@@ -16682,7 +16712,15 @@
     "createdAt": "2026-11-30T08:31:58.647Z"
    },
    "blobId": "EZ1BUEsUu4mD4bO9KfEXOpMu4jT9oRLVxX9NHG0Z9po",
-   "committedAt": "2026-11-30T08:32:14.686Z"
+   "committedAt": "2026-11-30T08:32:14.686Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z",
+   "lesson": {
+    "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-BTC-2026-11-29|type=DIRECTION|regime=down/low/contracting|sim=2026-12-06|adj=lower|mag=0.05]\nLESSON (DIRECTION, downtrend, low volatility, volatility contracting): In a deep downtrend (drawdown30 >20%, below falling SMA) with vol contracting after a big drop, a calm week can precede a sudden crash. Low volRatio is not safety; tail risk stays downside-skewed, so I shouldn't drift to 0.5 and should lean lower. Applies when trend down, volRegime low, volTrend contracting, volRatio<0.6, drawdown30>20%, smaDist20<-3%, smaSlope20<-2%, ret7 flat. Next time, lower my P(YES) by about 0.05.",
+    "adjustment": "lower",
+    "magnitude": 0.05,
+    "model": "anthropic/claude-sonnet-5.5",
+    "blobId": "uQP9I26fe_dPIKUYfvpuEBwWJlloZ0otAJsWH0fDIVs"
+   }
   },
   {
    "question": {
@@ -16706,7 +16744,8 @@
      "trend": "down",
      "volRegime": "low",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 0
    },
    "forecast": {
     "questionId": "DIRECTION-ETH-2026-11-29",
@@ -16759,7 +16798,15 @@
     "createdAt": "2026-11-30T08:31:58.823Z"
    },
    "blobId": "QrzlinWxrcadYUeXpULEgGKjok5sQ1xVualKOBq7R5I",
-   "committedAt": "2026-11-30T08:32:21.518Z"
+   "committedAt": "2026-11-30T08:32:21.518Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z",
+   "lesson": {
+    "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-ETH-2026-11-29|type=DIRECTION|regime=down/low/contracting|sim=2026-12-06|adj=lower|mag=0.07]\nLESSON (DIRECTION, downtrend, low volatility, volatility contracting): After a steep, persistent slide (ret30 about -26%, drawdown30 over 30%), a sudden calm (volRatio 0.29) with flat ret7 is not a reliable base; the trend tended to resume with a sharp drop. I should not lean toward YES on compression or mean reversion. Applies when trend down, volRatio<0.4, drawdown30>25%, ret30<-20%, smaSlope20 strongly negative, price below SMA20. Next time, lower my P(YES) by about 0.07.",
+    "adjustment": "lower",
+    "magnitude": 0.07,
+    "model": "anthropic/claude-sonnet-5.5",
+    "blobId": "AScWthR9em6PRluK-yGdOiYRwc_RtTWkor16pBASS_E"
+   }
   },
   {
    "question": {
@@ -16783,7 +16830,8 @@
      "trend": "down",
      "volRegime": "low",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 0
    },
    "forecast": {
     "questionId": "DIRECTION-SOL-2026-11-29",
@@ -16836,7 +16884,15 @@
     "createdAt": "2026-11-30T08:32:20.375Z"
    },
    "blobId": "Hsr-16B_Pq7mnzAsqf4c6HiXIWaGtKBKpMdKdI3FpOE",
-   "committedAt": "2026-11-30T08:32:53.691Z"
+   "committedAt": "2026-11-30T08:32:53.691Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z",
+   "lesson": {
+    "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-SOL-2026-11-29|type=DIRECTION|regime=down/low/contracting|sim=2026-12-06|adj=lower|mag=0.05]\nLESSON (DIRECTION, downtrend, low volatility, volatility contracting): After a steep, persistent downtrend with a deep drawdown, a quiet contracting-vol stretch looks like a pause, not a reversal. Downside tail risk stays fat, so I shouldn't drift toward 0.5. I lean bearish, though a crash this size is partly luck. Applies when trend down, volRegime low, volTrend contracting, volRatio<0.7, ret30 below -20%, drawdown30>20%, smaSlope20 negative. Next time, lower my P(YES) by about 0.05.",
+    "adjustment": "lower",
+    "magnitude": 0.05,
+    "model": "anthropic/claude-sonnet-5.5",
+    "blobId": "ZZxpliAoqwVVN9NIRB7Tt5AcZNfRtcJB6pAuGlIZKLY"
+   }
   },
   {
    "question": {
@@ -16860,7 +16916,8 @@
      "trend": "down",
      "volRegime": "normal",
      "volTrend": "contracting"
-    }
+    },
+    "outcome": 0
    },
    "forecast": {
     "questionId": "DIRECTION-SUI-2026-11-29",
@@ -16910,7 +16967,8 @@
     "createdAt": "2026-11-30T08:32:41.619Z"
    },
    "blobId": "dCp_Nj30YjyruuhuBnF5UHJBqFLJHDsCFl2i731pixU",
-   "committedAt": "2026-11-30T08:33:08.942Z"
+   "committedAt": "2026-11-30T08:33:08.942Z",
+   "resolvedAt": "2026-12-07T08:21:41.793Z"
   },
   {
    "question": {
@@ -19986,6 +20044,617 @@
    },
    "blobId": "_Y4_f9MisibJYSP2VFdhrzDfrSPH8_EwEhNfmxCzSII",
    "committedAt": "2026-12-06T07:42:21.671Z"
+  },
+  {
+   "question": {
+    "id": "BREAKOUT-BTC-2026-12-06",
+    "symbol": "BTC",
+    "assetCode": "Asset A",
+    "type": "BREAKOUT",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "threshold": 0.052,
+    "split": "live",
+    "features": {
+     "ret7": -22.64,
+     "ret30": -38.78,
+     "vol7": 7.49,
+     "vol30": 4.1,
+     "volRatio": 1.83,
+     "smaDist20": -19.81,
+     "smaSlope20": -7.02,
+     "drawdown30": 39.11,
+     "lastRange": 9.42,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "BREAKOUT-BTC-2026-12-06",
+    "arm": "mem",
+    "p": 0.72,
+    "rationale": "Daily vol30 of 4.1% implies a 7-day sigma near 10.8%, so the 5.2% barrier is about half a sigma and touching either side is likely. I shaded down for the post-capitulation chop pattern in lesson 1, which partly matches on trend, high vol, expanding vol and ret7.",
+    "citedBlobIds": [
+     "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA"
+    ],
+    "recalled": [
+     {
+      "blobId": "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+      "distance": 0.32151619854889235,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SOL-2026-11-14|type=BREAKOUT|regime=down/high/expanding|sim=2026-11-21|adj=lower|mag=0.10]\nLESSON (BREAKOUT, downtrend, high volatility, volatility expanding): After a capitulation-style final day (range >14%, ret7 near -22%), volatility often mean-reverts and price chops in a range. Both barriers sat just out of reach (+7.8% and -7.7% vs 8.1%). I shouldn't push breakout odds above the sigma estimate after a blowoff bar. Applies when trend down, volRegime high, volTrend expanding, lastRange >12%, ret7 < -15%, smaDist20 < -15%, barrier near 1 sigma of… Next time, lower my P(YES) by about 0.10.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+      "distance": 0.3236961119982754,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-BTC-2026-11-29|type=BREAKOUT|regime=down/low/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, low volatility, volatility contracting): After a steep drawdown, quiet recent closes (volRatio near 0.5) can hide wide intraday ranges and fat-tail downside. I shouldn't discount vol30 for low vol7 in a down trend; the breakout barrier was easily reachable and I underweighted it. Applies when trend down, volRatio<0.6, drawdown30>20%, ret30<-15%, lastRange well above vol7, barrier about 5% over 7 days. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+      "distance": 0.32466091250717344,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SUI-2026-11-29|type=BREAKOUT|regime=down/normal/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, normal volatility, volatility contracting): When a steep downtrend (ret30 near -27%, drawdown30 >30%) shows vol7 well below vol30, I shouldn't trust the calm week. Wide daily ranges and a sustained slide make 11% touches likely, and downside tail breaks came with a sudden crash. I should lean toward YES. Applies when trend down, drawdown30 >25%, volRatio <0.8, lastRange >4%, barriers ~11% away, 7-day horizon. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+      "distance": 0.32628605989389425,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-ETH-2026-11-23|type=BREAKOUT|regime=down/high/stable|sim=2026-11-30|adj=lower|mag=0.08]\nLESSON (BREAKOUT, downtrend, high volatility, volatility stable): After a capitulation-style leg down with a huge range day (lastRange ~8.7%), vol30 is inflated by a few outlier days, so sigma-based touch estimates overstate the next week. Price consolidated inside the range; I shouldn't lean on a trend or past calibration alone. Applies when trend down, volRegime high, volTrend stable, volRatio ~1.1, drawdown30 >25%, lastRange >8%, vol30 ~3.5%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+      "distance": 0.3273120414578816,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=BREAKOUT-BTC-2026-04-06|type=BREAKOUT|regime=flat/low/contracting|sim=2026-04-13|adj=raise|mag=0.08]\nLESSON (BREAKOUT, no clear trend, low volatility, volatility contracting): In flat, low, contracting vol with a big prior range (drawdown30 near 9%) and a strong last-day range, I underweighted a trending breakout. Barrier touches grew from a 1-day gap and then drift; sigma from vol30 understated this. Don't over-shade for contraction. Applies when trend flat, volRegime low, volTrend contracting, volRatio<0.8, drawdown30 ~9%, lastRange ~3%, ret7 positive. Next time, raise my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:23:23.033Z"
+   },
+   "blobId": "kn4qBEnmaB3IM5Kfb9xLwATdJzST7wsv6H2SowjcKiI",
+   "committedAt": "2026-12-07T08:23:58.668Z"
+  },
+  {
+   "question": {
+    "id": "BREAKOUT-ETH-2026-12-06",
+    "symbol": "ETH",
+    "assetCode": "Asset C",
+    "type": "BREAKOUT",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "threshold": 0.075,
+    "split": "live",
+    "features": {
+     "ret7": -13.54,
+     "ret30": -36.04,
+     "vol7": 6.36,
+     "vol30": 3.99,
+     "volRatio": 1.59,
+     "smaDist20": -12.95,
+     "smaSlope20": -5.56,
+     "drawdown30": 36.4,
+     "lastRange": 9.62,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "BREAKOUT-ETH-2026-12-06",
+    "arm": "mem",
+    "p": 0.8,
+    "rationale": "Daily vol30 near 4% implies a 7-day sigma around 10%, so each 7.5% barrier is under one sigma and either touch is likely, especially with intraday highs and lows counted. No lesson's conditions match here (volRatio is 1.59, ret7 is above -15%), so I rely on the volatility estimate and a slight upward nudge for past under-forecasting.",
+    "citedBlobIds": [],
+    "recalled": [
+     {
+      "blobId": "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+      "distance": 0.31949184770307903,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SOL-2026-11-14|type=BREAKOUT|regime=down/high/expanding|sim=2026-11-21|adj=lower|mag=0.10]\nLESSON (BREAKOUT, downtrend, high volatility, volatility expanding): After a capitulation-style final day (range >14%, ret7 near -22%), volatility often mean-reverts and price chops in a range. Both barriers sat just out of reach (+7.8% and -7.7% vs 8.1%). I shouldn't push breakout odds above the sigma estimate after a blowoff bar. Applies when trend down, volRegime high, volTrend expanding, lastRange >12%, ret7 < -15%, smaDist20 < -15%, barrier near 1 sigma of… Next time, lower my P(YES) by about 0.10.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+      "distance": 0.3205274498044889,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-BTC-2026-11-29|type=BREAKOUT|regime=down/low/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, low volatility, volatility contracting): After a steep drawdown, quiet recent closes (volRatio near 0.5) can hide wide intraday ranges and fat-tail downside. I shouldn't discount vol30 for low vol7 in a down trend; the breakout barrier was easily reachable and I underweighted it. Applies when trend down, volRatio<0.6, drawdown30>20%, ret30<-15%, lastRange well above vol7, barrier about 5% over 7 days. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+      "distance": 0.3218039251166085,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SUI-2026-11-29|type=BREAKOUT|regime=down/normal/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, normal volatility, volatility contracting): When a steep downtrend (ret30 near -27%, drawdown30 >30%) shows vol7 well below vol30, I shouldn't trust the calm week. Wide daily ranges and a sustained slide make 11% touches likely, and downside tail breaks came with a sudden crash. I should lean toward YES. Applies when trend down, drawdown30 >25%, volRatio <0.8, lastRange >4%, barriers ~11% away, 7-day horizon. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+      "distance": 0.3218780355934048,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-ETH-2026-11-23|type=BREAKOUT|regime=down/high/stable|sim=2026-11-30|adj=lower|mag=0.08]\nLESSON (BREAKOUT, downtrend, high volatility, volatility stable): After a capitulation-style leg down with a huge range day (lastRange ~8.7%), vol30 is inflated by a few outlier days, so sigma-based touch estimates overstate the next week. Price consolidated inside the range; I shouldn't lean on a trend or past calibration alone. Applies when trend down, volRegime high, volTrend stable, volRatio ~1.1, drawdown30 >25%, lastRange >8%, vol30 ~3.5%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+      "distance": 0.3244697195744096,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=BREAKOUT-BTC-2026-04-06|type=BREAKOUT|regime=flat/low/contracting|sim=2026-04-13|adj=raise|mag=0.08]\nLESSON (BREAKOUT, no clear trend, low volatility, volatility contracting): In flat, low, contracting vol with a big prior range (drawdown30 near 9%) and a strong last-day range, I underweighted a trending breakout. Barrier touches grew from a 1-day gap and then drift; sigma from vol30 understated this. Don't over-shade for contraction. Applies when trend flat, volRegime low, volTrend contracting, volRatio<0.8, drawdown30 ~9%, lastRange ~3%, ret7 positive. Next time, raise my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:23:22.714Z"
+   },
+   "blobId": "A72phTt-Co-GsZKC1Z8Qf8osHCbH2YimnxayBJL37XI",
+   "committedAt": "2026-12-07T08:23:59.418Z"
+  },
+  {
+   "question": {
+    "id": "BREAKOUT-SOL-2026-12-06",
+    "symbol": "SOL",
+    "assetCode": "Asset D",
+    "type": "BREAKOUT",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "threshold": 0.084,
+    "split": "live",
+    "features": {
+     "ret7": -14.27,
+     "ret30": -32.1,
+     "vol7": 7.73,
+     "vol30": 4.61,
+     "volRatio": 1.68,
+     "smaDist20": -11.85,
+     "smaSlope20": -4.13,
+     "drawdown30": 32.5,
+     "lastRange": 10.64,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "BREAKOUT-SOL-2026-12-06",
+    "arm": "mem",
+    "p": 0.62,
+    "rationale": "Daily vol30 of 4.6% implies roughly 12% sigma over 7 days, so the 8.4% barrier is about 0.7 sigma and reachable on either side. The downside 91.60 sits just below the day 0 intraday low. No lessons match the volRatio and range conditions, so I relied on the calibration gap for breakouts.",
+    "citedBlobIds": [],
+    "recalled": [
+     {
+      "blobId": "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+      "distance": 0.3156087011641806,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-BTC-2026-11-29|type=BREAKOUT|regime=down/low/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, low volatility, volatility contracting): After a steep drawdown, quiet recent closes (volRatio near 0.5) can hide wide intraday ranges and fat-tail downside. I shouldn't discount vol30 for low vol7 in a down trend; the breakout barrier was easily reachable and I underweighted it. Applies when trend down, volRatio<0.6, drawdown30>20%, ret30<-15%, lastRange well above vol7, barrier about 5% over 7 days. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+      "distance": 0.31624585379401327,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SOL-2026-11-14|type=BREAKOUT|regime=down/high/expanding|sim=2026-11-21|adj=lower|mag=0.10]\nLESSON (BREAKOUT, downtrend, high volatility, volatility expanding): After a capitulation-style final day (range >14%, ret7 near -22%), volatility often mean-reverts and price chops in a range. Both barriers sat just out of reach (+7.8% and -7.7% vs 8.1%). I shouldn't push breakout odds above the sigma estimate after a blowoff bar. Applies when trend down, volRegime high, volTrend expanding, lastRange >12%, ret7 < -15%, smaDist20 < -15%, barrier near 1 sigma of… Next time, lower my P(YES) by about 0.10.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+      "distance": 0.3167278529447177,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SUI-2026-11-29|type=BREAKOUT|regime=down/normal/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, normal volatility, volatility contracting): When a steep downtrend (ret30 near -27%, drawdown30 >30%) shows vol7 well below vol30, I shouldn't trust the calm week. Wide daily ranges and a sustained slide make 11% touches likely, and downside tail breaks came with a sudden crash. I should lean toward YES. Applies when trend down, drawdown30 >25%, volRatio <0.8, lastRange >4%, barriers ~11% away, 7-day horizon. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+      "distance": 0.31734476581000404,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-ETH-2026-11-23|type=BREAKOUT|regime=down/high/stable|sim=2026-11-30|adj=lower|mag=0.08]\nLESSON (BREAKOUT, downtrend, high volatility, volatility stable): After a capitulation-style leg down with a huge range day (lastRange ~8.7%), vol30 is inflated by a few outlier days, so sigma-based touch estimates overstate the next week. Price consolidated inside the range; I shouldn't lean on a trend or past calibration alone. Applies when trend down, volRegime high, volTrend stable, volRatio ~1.1, drawdown30 >25%, lastRange >8%, vol30 ~3.5%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
+      "distance": 0.31984166519288504,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=BREAKOUT-ETH-2026-06-22|type=BREAKOUT|regime=flat/low/contracting|sim=2026-06-29|adj=raise|mag=0.10]\nLESSON (BREAKOUT, no clear trend, low volatility, volatility contracting): After a sharp drawdown and a vol spike, a calm recent week (volRatio ~0.5) is often just a pause. I shouldn't discount vol30 so heavily; a downtrend with 30-day vol above 3% can still break a 9% barrier within 7 days. Applies when volRatio<0.6, vol30>3%, drawdown30>15%, smaSlope20 strongly negative, vol7 low, barrier about 1 sigma of vol30. Next time, raise my P(YES) by about 0.10.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:23:46.483Z"
+   },
+   "blobId": "H6nE77lWGVqQVsu0rEBnCHyxT287cbPMC4j-9ZvmSQ0",
+   "committedAt": "2026-12-07T08:24:17.565Z"
+  },
+  {
+   "question": {
+    "id": "BREAKOUT-SUI-2026-12-06",
+    "symbol": "SUI",
+    "assetCode": "Asset B",
+    "type": "BREAKOUT",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "threshold": 0.11,
+    "split": "live",
+    "features": {
+     "ret7": -10.54,
+     "ret30": -32.44,
+     "vol7": 6.58,
+     "vol30": 4.51,
+     "volRatio": 1.46,
+     "smaDist20": -10.51,
+     "smaSlope20": -5.38,
+     "drawdown30": 32.88,
+     "lastRange": 7.34,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "BREAKOUT-SUI-2026-12-06",
+    "arm": "mem",
+    "p": 0.57,
+    "rationale": "Daily vol30 of 4.5% implies a 7-day sigma near 12%, so an 11% move touches a barrier roughly half the time or more on either side, and intraday ranges add touch chances. Recent range is narrower than vol30 suggests, so I stay modest. No lesson conditions match, so no adjustment is applied.",
+    "citedBlobIds": [],
+    "recalled": [
+     {
+      "blobId": "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+      "distance": 0.31754802676131644,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-BTC-2026-11-29|type=BREAKOUT|regime=down/low/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, low volatility, volatility contracting): After a steep drawdown, quiet recent closes (volRatio near 0.5) can hide wide intraday ranges and fat-tail downside. I shouldn't discount vol30 for low vol7 in a down trend; the breakout barrier was easily reachable and I underweighted it. Applies when trend down, volRatio<0.6, drawdown30>20%, ret30<-15%, lastRange well above vol7, barrier about 5% over 7 days. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+      "distance": 0.3180288420660915,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SOL-2026-11-14|type=BREAKOUT|regime=down/high/expanding|sim=2026-11-21|adj=lower|mag=0.10]\nLESSON (BREAKOUT, downtrend, high volatility, volatility expanding): After a capitulation-style final day (range >14%, ret7 near -22%), volatility often mean-reverts and price chops in a range. Both barriers sat just out of reach (+7.8% and -7.7% vs 8.1%). I shouldn't push breakout odds above the sigma estimate after a blowoff bar. Applies when trend down, volRegime high, volTrend expanding, lastRange >12%, ret7 < -15%, smaDist20 < -15%, barrier near 1 sigma of… Next time, lower my P(YES) by about 0.10.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+      "distance": 0.3189197221092587,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-SUI-2026-11-29|type=BREAKOUT|regime=down/normal/contracting|sim=2026-12-06|adj=raise|mag=0.15]\nLESSON (BREAKOUT, downtrend, normal volatility, volatility contracting): When a steep downtrend (ret30 near -27%, drawdown30 >30%) shows vol7 well below vol30, I shouldn't trust the calm week. Wide daily ranges and a sustained slide make 11% touches likely, and downside tail breaks came with a sudden crash. I should lean toward YES. Applies when trend down, drawdown30 >25%, volRatio <0.8, lastRange >4%, barriers ~11% away, 7-day horizon. Next time, raise my P(YES) by about 0.15.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+      "distance": 0.3202225793070692,
+      "text": "[TUITION v1|kind=lesson|run=live|q=BREAKOUT-ETH-2026-11-23|type=BREAKOUT|regime=down/high/stable|sim=2026-11-30|adj=lower|mag=0.08]\nLESSON (BREAKOUT, downtrend, high volatility, volatility stable): After a capitulation-style leg down with a huge range day (lastRange ~8.7%), vol30 is inflated by a few outlier days, so sigma-based touch estimates overstate the next week. Price consolidated inside the range; I shouldn't lean on a trend or past calibration alone. Applies when trend down, volRegime high, volTrend stable, volRatio ~1.1, drawdown30 >25%, lastRange >8%, vol30 ~3.5%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
+      "distance": 0.32111628794337077,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=BREAKOUT-SUI-2026-05-04|type=BREAKOUT|regime=flat/low/contracting|sim=2026-05-11|adj=raise|mag=0.12]\nLESSON (BREAKOUT, no clear trend, low volatility, volatility contracting): When vol7 is far below vol30 (volRatio ~0.4) after a 30-day history of large jumps, the quiet is not a safe signal. Fat-tailed spikes can occur, so I should not shade breakout odds down for contraction alone; the vol30 sigma estimate deserves more weight. Applies when flat trend, low vol, contracting, volRatio<0.5, vol30 high (~3%), drawdown30 ~10%, lastRange large vs vol7. Next time, raise my P(YES) by about 0.12.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:24:06.192Z"
+   },
+   "blobId": "Sbg-i4b_46By_R_B_aKe2_Hva5RBxdhNEqniYXCC8WA",
+   "committedAt": "2026-12-07T08:24:35.499Z"
+  },
+  {
+   "question": {
+    "id": "DIRECTION-BTC-2026-12-06",
+    "symbol": "BTC",
+    "assetCode": "Asset A",
+    "type": "DIRECTION",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "split": "live",
+    "features": {
+     "ret7": -22.64,
+     "ret30": -38.78,
+     "vol7": 7.49,
+     "vol30": 4.1,
+     "volRatio": 1.83,
+     "smaDist20": -19.81,
+     "smaSlope20": -7.02,
+     "drawdown30": 39.11,
+     "lastRange": 9.42,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "DIRECTION-BTC-2026-12-06",
+    "arm": "mem",
+    "p": 0.3,
+    "rationale": "Strong downtrend with high, expanding volatility, price far below falling 20-day mean and deep drawdown; prior bounces faded. Lessons 2, 3, 5 apply and lean bearish; calibration shows overforecasting in down-trend direction questions, supporting a lower estimate.",
+    "citedBlobIds": [
+     "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+     "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+     "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8"
+    ],
+    "recalled": [
+     {
+      "blobId": "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+      "distance": 0.3056743814347932,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-08-03|type=DIRECTION|regime=down/low/stable|sim=2026-08-10|adj=raise|mag=0.04]\nLESSON (DIRECTION, downtrend, low volatility, volatility stable): In a down-trend with low, stable volatility, a deep drawdown and price a bit below a falling 20-day mean, 7-day direction is close to a coin flip with mean-reversion risk. I should not tilt bearish on trend alone; stay near 0.5. Applies when trend down, volRegime low, volTrend stable, drawdown30 >10%, smaDist20 about -2%, ret7 near flat. Next time, raise my P(YES) by about 0.04.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+      "distance": 0.32016751254998754,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-ETH-2026-11-04|type=DIRECTION|regime=flat/high/expanding|sim=2026-11-11|adj=lower|mag=0.12]\nLESSON (DIRECTION, no clear trend, high volatility, volatility expanding): A one-day spike of about 6.6% out of a persistent downtrend, in high and expanding volatility, fully reversed the next day and the decline continued. I should not treat such a bounce as a mean-reversion signal; it tends to fade, so I lean toward NO. Applies when Big one-day jump (lastRange>8%) after lower lows, volRatio>1.3, smaSlope20 negative, drawdown30>10%, volatility high… Next time, lower my P(YES) by about 0.12.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+      "distance": 0.32098670719639155,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-SOL-2026-11-02|type=DIRECTION|regime=down/normal/expanding|sim=2026-11-09|adj=lower|mag=0.07]\nLESSON (DIRECTION, downtrend, normal volatility, volatility expanding): In an established downtrend with price far below a falling 20-day average, a deep drawdown and expanding volatility, bounces fade and the slide tends to resume. I should lean more bearish than a near coin flip, but not by too much. Applies when trend down, volRegime normal, volTrend expanding, smaDist20 below -8%, smaSlope20 negative, drawdown30 above 20%… Next time, lower my P(YES) by about 0.07.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+      "distance": 0.32134840098815454,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-07-27|type=DIRECTION|regime=down/normal/stable|sim=2026-08-03|adj=lower|mag=0.05]\nLESSON (DIRECTION, downtrend, normal volatility, volatility stable): In a down trend with normal, stable volatility and a deep drawdown, a mild bearish tilt was right but too timid; after a large reversal day, follow-through lower was likely. I should not hover near 0.48 when trend and a negative day-0 move agree. Applies when trend down, volRegime normal, volTrend stable, smaDist20 below -2%, smaSlope20 negative, drawdown30 above 10%… Next time, lower my P(YES) by about 0.05.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+      "distance": 0.3230457273113889,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-BTC-2026-11-06|type=DIRECTION|regime=down/high/expanding|sim=2026-11-13|adj=lower|mag=0.08]\nLESSON (DIRECTION, downtrend, high volatility, volatility expanding): In a down, high-vol, expanding regime with price below a falling 20-day mean and a deep drawdown, downside continuation was strong. I should not hedge toward mean reversion after a sharp reversal day; trend persistence dominated, so lean more bearish. Applies when trend down, volRegime high, volTrend expanding, volRatio>1.4, smaDist20<-4%, smaSlope20<-1%, drawdown30>10%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:23:21.810Z"
+   },
+   "blobId": "h0AMVevpiHZfkfWEP7f2PkY1bA5aolibEFYOeIcq-jE",
+   "committedAt": "2026-12-07T08:23:39.044Z"
+  },
+  {
+   "question": {
+    "id": "DIRECTION-ETH-2026-12-06",
+    "symbol": "ETH",
+    "assetCode": "Asset C",
+    "type": "DIRECTION",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "split": "live",
+    "features": {
+     "ret7": -13.54,
+     "ret30": -36.04,
+     "vol7": 6.36,
+     "vol30": 3.99,
+     "volRatio": 1.59,
+     "smaDist20": -12.95,
+     "smaSlope20": -5.56,
+     "drawdown30": 36.4,
+     "lastRange": 9.62,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "DIRECTION-ETH-2026-12-06",
+    "arm": "mem",
+    "p": 0.3,
+    "rationale": "Strong downtrend, price far below falling 20-day average, deep drawdown, high expanding volatility, and a large day-0 range with close near lows suggest continuation. Lessons favor bearish lean; calibration shows past DIRECTION forecasts in this regime were too high, so I go below 0.5.",
+    "citedBlobIds": [
+     "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+     "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
+     "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE"
+    ],
+    "recalled": [
+     {
+      "blobId": "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+      "distance": 0.3043197207684609,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-08-03|type=DIRECTION|regime=down/low/stable|sim=2026-08-10|adj=raise|mag=0.04]\nLESSON (DIRECTION, downtrend, low volatility, volatility stable): In a down-trend with low, stable volatility, a deep drawdown and price a bit below a falling 20-day mean, 7-day direction is close to a coin flip with mean-reversion risk. I should not tilt bearish on trend alone; stay near 0.5. Applies when trend down, volRegime low, volTrend stable, drawdown30 >10%, smaDist20 about -2%, ret7 near flat. Next time, raise my P(YES) by about 0.04.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+      "distance": 0.3175440514239777,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-ETH-2026-11-04|type=DIRECTION|regime=flat/high/expanding|sim=2026-11-11|adj=lower|mag=0.12]\nLESSON (DIRECTION, no clear trend, high volatility, volatility expanding): A one-day spike of about 6.6% out of a persistent downtrend, in high and expanding volatility, fully reversed the next day and the decline continued. I should not treat such a bounce as a mean-reversion signal; it tends to fade, so I lean toward NO. Applies when Big one-day jump (lastRange>8%) after lower lows, volRatio>1.3, smaSlope20 negative, drawdown30>10%, volatility high… Next time, lower my P(YES) by about 0.12.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
+      "distance": 0.3211145677088013,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-SOL-2026-11-03|type=DIRECTION|regime=down/normal/expanding|sim=2026-11-10|adj=lower|mag=0.08]\nLESSON (DIRECTION, downtrend, normal volatility, volatility expanding): In a persistent downtrend with price well below a falling 20-day average, expanding volatility and a deep drawdown, I should not hedge toward a bounce; continuation was strong. A mild 0.45 was right-direction but too timid. Applies when trend down, volRegime normal, volTrend expanding, volRatio>1.2, smaDist20<-6%, smaSlope20<-2%, drawdown30>20%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+      "distance": 0.32166829969442623,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-07-27|type=DIRECTION|regime=down/normal/stable|sim=2026-08-03|adj=lower|mag=0.05]\nLESSON (DIRECTION, downtrend, normal volatility, volatility stable): In a down trend with normal, stable volatility and a deep drawdown, a mild bearish tilt was right but too timid; after a large reversal day, follow-through lower was likely. I should not hover near 0.48 when trend and a negative day-0 move agree. Applies when trend down, volRegime normal, volTrend stable, smaDist20 below -2%, smaSlope20 negative, drawdown30 above 10%… Next time, lower my P(YES) by about 0.05.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+      "distance": 0.3217761390945263,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-SOL-2026-11-02|type=DIRECTION|regime=down/normal/expanding|sim=2026-11-09|adj=lower|mag=0.07]\nLESSON (DIRECTION, downtrend, normal volatility, volatility expanding): In an established downtrend with price far below a falling 20-day average, a deep drawdown and expanding volatility, bounces fade and the slide tends to resume. I should lean more bearish than a near coin flip, but not by too much. Applies when trend down, volRegime normal, volTrend expanding, smaDist20 below -8%, smaSlope20 negative, drawdown30 above 20%… Next time, lower my P(YES) by about 0.07.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:23:21.730Z"
+   },
+   "blobId": "Sc_RUjyySZvUy_2qqakPvmGLut1Ats1dO5hgsO-0uPo",
+   "committedAt": "2026-12-07T08:23:40.331Z"
+  },
+  {
+   "question": {
+    "id": "DIRECTION-SOL-2026-12-06",
+    "symbol": "SOL",
+    "assetCode": "Asset D",
+    "type": "DIRECTION",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "split": "live",
+    "features": {
+     "ret7": -14.27,
+     "ret30": -32.1,
+     "vol7": 7.73,
+     "vol30": 4.61,
+     "volRatio": 1.68,
+     "smaDist20": -11.85,
+     "smaSlope20": -4.13,
+     "drawdown30": 32.5,
+     "lastRange": 10.64,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "DIRECTION-SOL-2026-12-06",
+    "arm": "mem",
+    "p": 0.3,
+    "rationale": "Strong downtrend with deep drawdown, price well below falling 20-day mean, high and expanding volatility, and a sharp reversal day at day 0 that did not hold. Lessons 2 and 5 favor bearish continuation; lesson 1 (low vol) and 4 (normal vol) do not match. Calibration shows overforecasting in this regime, so I stay well below 0.5.",
+    "citedBlobIds": [
+     "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+     "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE"
+    ],
+    "recalled": [
+     {
+      "blobId": "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+      "distance": 0.3014840006865803,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-08-03|type=DIRECTION|regime=down/low/stable|sim=2026-08-10|adj=raise|mag=0.04]\nLESSON (DIRECTION, downtrend, low volatility, volatility stable): In a down-trend with low, stable volatility, a deep drawdown and price a bit below a falling 20-day mean, 7-day direction is close to a coin flip with mean-reversion risk. I should not tilt bearish on trend alone; stay near 0.5. Applies when trend down, volRegime low, volTrend stable, drawdown30 >10%, smaDist20 about -2%, ret7 near flat. Next time, raise my P(YES) by about 0.04.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+      "distance": 0.31896597878374944,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-BTC-2026-11-06|type=DIRECTION|regime=down/high/expanding|sim=2026-11-13|adj=lower|mag=0.08]\nLESSON (DIRECTION, downtrend, high volatility, volatility expanding): In a down, high-vol, expanding regime with price below a falling 20-day mean and a deep drawdown, downside continuation was strong. I should not hedge toward mean reversion after a sharp reversal day; trend persistence dominated, so lean more bearish. Applies when trend down, volRegime high, volTrend expanding, volRatio>1.4, smaDist20<-4%, smaSlope20<-1%, drawdown30>10%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+      "distance": 0.3192583453224963,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-ETH-2026-11-04|type=DIRECTION|regime=flat/high/expanding|sim=2026-11-11|adj=lower|mag=0.12]\nLESSON (DIRECTION, no clear trend, high volatility, volatility expanding): A one-day spike of about 6.6% out of a persistent downtrend, in high and expanding volatility, fully reversed the next day and the decline continued. I should not treat such a bounce as a mean-reversion signal; it tends to fade, so I lean toward NO. Applies when Big one-day jump (lastRange>8%) after lower lows, volRatio>1.3, smaSlope20 negative, drawdown30>10%, volatility high… Next time, lower my P(YES) by about 0.12.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+      "distance": 0.3195012556990616,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-07-27|type=DIRECTION|regime=down/normal/stable|sim=2026-08-03|adj=lower|mag=0.05]\nLESSON (DIRECTION, downtrend, normal volatility, volatility stable): In a down trend with normal, stable volatility and a deep drawdown, a mild bearish tilt was right but too timid; after a large reversal day, follow-through lower was likely. I should not hover near 0.48 when trend and a negative day-0 move agree. Applies when trend down, volRegime normal, volTrend stable, smaDist20 below -2%, smaSlope20 negative, drawdown30 above 10%… Next time, lower my P(YES) by about 0.05.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+      "distance": 0.3204004618948205,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-SOL-2026-11-02|type=DIRECTION|regime=down/normal/expanding|sim=2026-11-09|adj=lower|mag=0.07]\nLESSON (DIRECTION, downtrend, normal volatility, volatility expanding): In an established downtrend with price far below a falling 20-day average, a deep drawdown and expanding volatility, bounces fade and the slide tends to resume. I should lean more bearish than a near coin flip, but not by too much. Applies when trend down, volRegime normal, volTrend expanding, smaDist20 below -8%, smaSlope20 negative, drawdown30 above 20%… Next time, lower my P(YES) by about 0.07.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:23:42.417Z"
+   },
+   "blobId": "rqMnERviVsSGqZeBGspX-qnsP9IXk5v0o886Gybz8X4",
+   "committedAt": "2026-12-07T08:24:17.859Z"
+  },
+  {
+   "question": {
+    "id": "DIRECTION-SUI-2026-12-06",
+    "symbol": "SUI",
+    "assetCode": "Asset B",
+    "type": "DIRECTION",
+    "decisionDate": "2026-12-06",
+    "resolveDate": "2026-12-13",
+    "split": "live",
+    "features": {
+     "ret7": -10.54,
+     "ret30": -32.44,
+     "vol7": 6.58,
+     "vol30": 4.51,
+     "volRatio": 1.46,
+     "smaDist20": -10.51,
+     "smaSlope20": -5.38,
+     "drawdown30": 32.88,
+     "lastRange": 7.34,
+     "trend": "down",
+     "volRegime": "high",
+     "volTrend": "expanding"
+    }
+   },
+   "forecast": {
+    "questionId": "DIRECTION-SUI-2026-12-06",
+    "arm": "mem",
+    "p": 0.42,
+    "rationale": "Down trend, high and expanding volatility, price far below a falling 20-day mean, and a deep drawdown all match lesson 4, which favours continuation lower after a sharp reversal day. The lastRange condition for lesson 3 is not met (7.34% vs >8%), so I did not apply it. Starting from about 0.5 and lowering by 0.08 gives 0.42.",
+    "citedBlobIds": [
+     "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8"
+    ],
+    "recalled": [
+     {
+      "blobId": "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+      "distance": 0.3020132818177086,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-08-03|type=DIRECTION|regime=down/low/stable|sim=2026-08-10|adj=raise|mag=0.04]\nLESSON (DIRECTION, downtrend, low volatility, volatility stable): In a down-trend with low, stable volatility, a deep drawdown and price a bit below a falling 20-day mean, 7-day direction is close to a coin flip with mean-reversion risk. I should not tilt bearish on trend alone; stay near 0.5. Applies when trend down, volRegime low, volTrend stable, drawdown30 >10%, smaDist20 about -2%, ret7 near flat. Next time, raise my P(YES) by about 0.04.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+      "distance": 0.32046852103300416,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SOL-2026-07-27|type=DIRECTION|regime=down/normal/stable|sim=2026-08-03|adj=lower|mag=0.05]\nLESSON (DIRECTION, downtrend, normal volatility, volatility stable): In a down trend with normal, stable volatility and a deep drawdown, a mild bearish tilt was right but too timid; after a large reversal day, follow-through lower was likely. I should not hover near 0.48 when trend and a negative day-0 move agree. Applies when trend down, volRegime normal, volTrend stable, smaDist20 below -2%, smaSlope20 negative, drawdown30 above 10%… Next time, lower my P(YES) by about 0.05.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+      "distance": 0.32052179665449054,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-ETH-2026-11-04|type=DIRECTION|regime=flat/high/expanding|sim=2026-11-11|adj=lower|mag=0.12]\nLESSON (DIRECTION, no clear trend, high volatility, volatility expanding): A one-day spike of about 6.6% out of a persistent downtrend, in high and expanding volatility, fully reversed the next day and the decline continued. I should not treat such a bounce as a mean-reversion signal; it tends to fade, so I lean toward NO. Applies when Big one-day jump (lastRange>8%) after lower lows, volRatio>1.3, smaSlope20 negative, drawdown30>10%, volatility high… Next time, lower my P(YES) by about 0.12.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+      "distance": 0.3206630003054638,
+      "text": "[TUITION v1|kind=lesson|run=live|q=DIRECTION-BTC-2026-11-06|type=DIRECTION|regime=down/high/expanding|sim=2026-11-13|adj=lower|mag=0.08]\nLESSON (DIRECTION, downtrend, high volatility, volatility expanding): In a down, high-vol, expanding regime with price below a falling 20-day mean and a deep drawdown, downside continuation was strong. I should not hedge toward mean reversion after a sharp reversal day; trend persistence dominated, so lean more bearish. Applies when trend down, volRegime high, volTrend expanding, volRatio>1.4, smaDist20<-4%, smaSlope20<-1%, drawdown30>10%. Next time, lower my P(YES) by about 0.08.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo",
+      "distance": 0.32075796738617524,
+      "text": "[TUITION v1|kind=lesson|run=r-20261106-1001-f2a8|q=DIRECTION-SUI-2026-04-06|type=DIRECTION|regime=down/low/contracting|sim=2026-04-13|adj=raise|mag=0.05]\nLESSON (DIRECTION, downtrend, low volatility, volatility contracting): When vol7 is far below vol30 after a deep drawdown, with a wide last-day range and a close pinned flat, compression often precedes a big upside burst. I should not lean bearish on trend alone; stay near 0.5 and widen uncertainty. Applies when trend down, volRegime low, volTrend contracting, volRatio<0.6, drawdown30>15%, lastRange large vs vol7, ret7 near 0. Next time, raise my P(YES) by about 0.05.",
+      "kind": "lesson"
+     },
+     {
+      "blobId": "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc",
+      "distance": 0.5531655916379494,
+      "text": "[TUITION v1|kind=calibration|run=live|sim=2026-11-12|n=48]\nCALIBRATION SNAPSHOT after 48 resolved forecasts.\nDIRECTION, down trend, normal vol: I forecast 0.45 on average (n=18) but it happened 0.00 of the time → my P(YES) was too HIGH by 0.45.\nBREAKOUT, down trend, normal vol: I forecast 0.38 on average (n=18) but it happened 0.61 of the time → my P(YES) was too LOW by 0.23.\nOverall Brier so far 0.242 (coin-flip is 0.250).",
+      "kind": "calibration"
+     }
+    ],
+    "model": "anthropic/claude-haiku-5.5",
+    "createdAt": "2026-12-07T08:24:03.829Z"
+   },
+   "blobId": "ZU1vDPmSsIJDVTU3HjTqHP7wI0aePVY0xXxYMDdMf9c",
+   "committedAt": "2026-12-07T08:24:39.209Z"
   }
  ],
  "calibrations": [
@@ -20123,6 +20792,11 @@
    "simDate": "2026-12-05",
    "n": 224,
    "blobId": "-7cb-GMfDhGTNSkfVUliP6qAoDUQJGLoEZvOSOo30So"
+  },
+  {
+   "simDate": "2026-12-06",
+   "n": 232,
+   "blobId": "4GMpomTJxvdGOp8hrV-k6AqBUwW2dzwC2A4BbErifQc"
   }
  ]
 }

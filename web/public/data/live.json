@@ -1,211 +1,8 @@
 {
- "generatedAt": "2026-12-06T07:40:17.689Z",
+ "generatedAt": "2026-12-07T08:21:41.793Z",
  "namespace": "tuition.live.forecasts",
- "latestDecisionDate": "2026-12-05",
+ "latestDecisionDate": "2026-12-06",
  "pending": [
-  {
-   "questionId": "BREAKOUT-BTC-2026-11-29",
-   "symbol": "BTC",
-   "assetCode": "Asset A",
-   "type": "BREAKOUT",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "threshold": 0.053,
-   "regime": "down/low/contracting",
-   "p": 0.45,
-   "rationale": "Vol30 implies about 0.8 sigma to the barrier over 7 days, giving a substantial touch chance. Vol7 and the recent closing range are quiet, implying about 1.6 sigma and a much lower chance. Blending these, with a small upward nudge from the breakout calibration gap, gives about 0.45. No cited lesson's conditions match closely (drawdown, volRatio, or volRegime differ), so…",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [],
-   "recalledBlobIds": [
-    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
-    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
-    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
-    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
-    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "Dtifr2YGk2u3ps6Mp1phQhHaCmm_B7lCWNG05ZcQwDI",
-   "committedAt": "2026-11-30T08:32:40.790Z"
-  },
-  {
-   "questionId": "BREAKOUT-ETH-2026-11-29",
-   "symbol": "ETH",
-   "assetCode": "Asset C",
-   "type": "BREAKOUT",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "threshold": 0.077,
-   "regime": "down/low/contracting",
-   "p": 0.6,
-   "rationale": "Barrier is about 0.9 sigma of 7-day vol30 per side, and recent intraday ranges (~4-5%) exceed what vol7 implies. Calibration shows BREAKOUT underforecast in down trends. Lesson 5 matches closely, so I lean above even.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8"
-   ],
-   "recalledBlobIds": [
-    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
-    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
-    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
-    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
-    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "Ps2q6hkY__HyXrUX_it6PMLovY_2FFU8KpNTexIMNjE",
-   "committedAt": "2026-11-30T08:32:34.712Z"
-  },
-  {
-   "questionId": "BREAKOUT-SOL-2026-11-29",
-   "symbol": "SOL",
-   "assetCode": "Asset D",
-   "type": "BREAKOUT",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "threshold": 0.085,
-   "regime": "down/low/contracting",
-   "p": 0.38,
-   "rationale": "Vol7 is calm, but vol30 (3.26%) and wide recent daily ranges imply a meaningful chance of touching ±8.5% within 7 days. Base estimate near 0.30, nudged up per the matching drawdown/vol30 lesson and the snapshot's breakout underforecasting.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8"
-   ],
-   "recalledBlobIds": [
-    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
-    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
-    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
-    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
-    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "nv5HBt6ZxJt-DtAVP06f7bg4Ho16dLrdA7v5xggKYB0",
-   "committedAt": "2026-11-30T08:32:57.352Z"
-  },
-  {
-   "questionId": "BREAKOUT-SUI-2026-11-29",
-   "symbol": "SUI",
-   "assetCode": "Asset B",
-   "type": "BREAKOUT",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "threshold": 0.113,
-   "regime": "down/normal/contracting",
-   "p": 0.5,
-   "rationale": "vol30-based sigma gives roughly 0.5 two-sided touch odds, while vol7 gives about 0.18. Recent highs and lows (111.78 and 89.61) sit near both barriers, and the calibration shows breakout forecasts run too low. Downtrend and contracting vol pull the estimate back toward the middle.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
-    "vXOV4xWGeqrF6CHOsy0OXSm1ii_2RtcFiixzFIpmgLE"
-   ],
-   "recalledBlobIds": [
-    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
-    "vXOV4xWGeqrF6CHOsy0OXSm1ii_2RtcFiixzFIpmgLE",
-    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
-    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
-    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "ZoSYzlHsYI0eAGdEeSxBWjrsKo80gQ-GMIVJ72-Mrtg",
-   "committedAt": "2026-11-30T08:33:16.070Z"
-  },
-  {
-   "questionId": "DIRECTION-BTC-2026-11-29",
-   "symbol": "BTC",
-   "assetCode": "Asset A",
-   "type": "DIRECTION",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "regime": "down/low/contracting",
-   "p": 0.45,
-   "rationale": "Downtrend with deep 30-day drawdown and price below falling 20-day mean suggests mild bearish persistence, but low contracting vol and a flat 7-day return keep it near a coin flip. Lesson 3 applies (downtrend, low vol, smaDist20 below -3%, smaSlope below -2%, drawdown above 10%, ret7 flat), suggesting a lower P(YES) by about 0.06. Calibration shows overforecasting in downtrend DIRECTION,…",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o"
-   ],
-   "recalledBlobIds": [
-    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
-    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
-    "5LVPebPNLi6Zy52Ka4dUz0KZHvpUKypyWkCVsPT_NpY",
-    "MpxN8winc4s_wujwSpmJe0rS444NpbR9XSRfhNKxFZg",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "EZ1BUEsUu4mD4bO9KfEXOpMu4jT9oRLVxX9NHG0Z9po",
-   "committedAt": "2026-11-30T08:32:14.686Z"
-  },
-  {
-   "questionId": "DIRECTION-ETH-2026-11-29",
-   "symbol": "ETH",
-   "assetCode": "Asset C",
-   "type": "DIRECTION",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "regime": "down/low/contracting",
-   "p": 0.45,
-   "rationale": "Downtrend, deep 30-day drawdown, price below falling 20-day mean, volatility contracting with flat ret7 and a wide last range. Mixed signals: persistence favors NO, mean-reversion and compression favor YES. Snapshot shows overforecasting on down-trend direction, so I lean slightly below 0.5.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
-    "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo"
-   ],
-   "recalledBlobIds": [
-    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
-    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
-    "MpxN8winc4s_wujwSpmJe0rS444NpbR9XSRfhNKxFZg",
-    "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "QrzlinWxrcadYUeXpULEgGKjok5sQ1xVualKOBq7R5I",
-   "committedAt": "2026-11-30T08:32:21.518Z"
-  },
-  {
-   "questionId": "DIRECTION-SOL-2026-11-29",
-   "symbol": "SOL",
-   "assetCode": "Asset D",
-   "type": "DIRECTION",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "regime": "down/low/contracting",
-   "p": 0.45,
-   "rationale": "Downtrend with deep 30-day drawdown and price below falling 20-day mean favors continuation, but low contracting vol and a flat 7-day return keep this near a coin flip. Lessons conflict (mean-reversion vs persistence); I tilt slightly bearish. Calibration snapshot shows past DIRECTION forecasts in downtrends were too high, supporting a lower estimate.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A"
-   ],
-   "recalledBlobIds": [
-    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
-    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
-    "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo",
-    "5LVPebPNLi6Zy52Ka4dUz0KZHvpUKypyWkCVsPT_NpY",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "Hsr-16B_Pq7mnzAsqf4c6HiXIWaGtKBKpMdKdI3FpOE",
-   "committedAt": "2026-11-30T08:32:53.691Z"
-  },
-  {
-   "questionId": "DIRECTION-SUI-2026-11-29",
-   "symbol": "SUI",
-   "assetCode": "Asset B",
-   "type": "DIRECTION",
-   "decisionDate": "2026-11-29",
-   "resolveDate": "2026-12-06",
-   "regime": "down/normal/contracting",
-   "p": 0.38,
-   "rationale": "Downtrend with normal volatility, price well below its 20-day mean and a deep drawdown. The calibration snapshot shows DIRECTION forecasts in this regime were too high, so I lean below 0.5. No lesson's conditions fully match, since volatility is normal and contracting, not low or stable.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [],
-   "recalledBlobIds": [
-    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
-    "9dmkhsKDC53GgyGMkY8JVv9hTfHE-FhtGvMhPqqfT2I",
-    "9LNJFaQu3eC-eGZRccW3ZV4Lgie19iV-y2MFivspfUg",
-    "tRHM4hdxpQb8IQstgjnSHPv3MAeSLTiEk1gyc87DpW4",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "dCp_Nj30YjyruuhuBnF5UHJBqFLJHDsCFl2i731pixU",
-   "committedAt": "2026-11-30T08:33:08.942Z"
-  },
   {
    "questionId": "BREAKOUT-BTC-2026-11-30",
    "symbol": "BTC",
@@ -1034,59 +831,6 @@
    "committedAt": "2026-12-05T07:56:47.735Z"
   },
   {
-   "questionId": "DIRECTION-ETH-2026-12-05",
-   "symbol": "ETH",
-   "assetCode": "Asset C",
-   "type": "DIRECTION",
-   "decisionDate": "2026-12-05",
-   "resolveDate": "2026-12-12",
-   "regime": "down/high/expanding",
-   "p": 0.3,
-   "rationale": "Strong downtrend, price far below falling 20-day average, deep drawdown, high and expanding volatility, and a large reversal day. Bounces tend to fade, so continuation lower is more likely. Lessons 2 and 4 apply; lesson 2 is the strongest match. Calibration shows past DIRECTION forecasts in this regime were too high.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
-    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE"
-   ],
-   "recalledBlobIds": [
-    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
-    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
-    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
-    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "HTnId68y-VD6WRYKlbvflVtxVMq0qHxl3Ku7revtNqk",
-   "committedAt": "2026-12-06T07:41:26.535Z"
-  },
-  {
-   "questionId": "DIRECTION-BTC-2026-12-05",
-   "symbol": "BTC",
-   "assetCode": "Asset A",
-   "type": "DIRECTION",
-   "decisionDate": "2026-12-05",
-   "resolveDate": "2026-12-12",
-   "regime": "down/high/expanding",
-   "p": 0.3,
-   "rationale": "Strong persistent downtrend, price far below falling 20-day average, deep drawdown, high expanding volatility, and a large reversal day with a sharp intraday low. Continuation is more likely than a bounce. Lessons 2 and 4 and 5 point bearish; lesson 1 suggests slight upward hedge but its conditions (low vol) do not match. Calibration shows DIRECTION downtrend forecasts were too…",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
-    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
-    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M"
-   ],
-   "recalledBlobIds": [
-    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
-    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
-    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
-    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "zmwOB_kDZWYh-jTKi7pKXVOMp4fyip0SOJbQXR50V9c",
-   "committedAt": "2026-12-06T07:41:29.261Z"
-  },
-  {
    "questionId": "BREAKOUT-BTC-2026-12-05",
    "symbol": "BTC",
    "assetCode": "Asset A",
@@ -1140,33 +884,6 @@
    "committedAt": "2026-12-06T07:41:47.270Z"
   },
   {
-   "questionId": "DIRECTION-SOL-2026-12-05",
-   "symbol": "SOL",
-   "assetCode": "Asset D",
-   "type": "DIRECTION",
-   "decisionDate": "2026-12-05",
-   "resolveDate": "2026-12-12",
-   "regime": "down/high/expanding",
-   "p": 0.3,
-   "rationale": "Strong downtrend, high and expanding volatility, deep drawdown, price far below falling 20-day average, and a large reversal day. Lessons 2, 4, 5 point bearish; lesson 1 (low vol) does not match. Calibration shows overforecasting in this regime, so I lean lower than 0.5.",
-   "model": "anthropic/claude-haiku-5.5",
-   "citedBlobIds": [
-    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
-    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
-    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M"
-   ],
-   "recalledBlobIds": [
-    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
-    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
-    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
-    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
-    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
-    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
-   ],
-   "blobId": "2hpi_uQWa_wwMOFePzDV9H7ugMjLHxoJpc0Mv2mK0Dw",
-   "committedAt": "2026-12-06T07:42:01.546Z"
-  },
-  {
    "questionId": "BREAKOUT-SOL-2026-12-05",
    "symbol": "SOL",
    "assetCode": "Asset D",
@@ -1215,6 +932,86 @@
    "committedAt": "2026-12-06T07:42:17.767Z"
   },
   {
+   "questionId": "DIRECTION-BTC-2026-12-05",
+   "symbol": "BTC",
+   "assetCode": "Asset A",
+   "type": "DIRECTION",
+   "decisionDate": "2026-12-05",
+   "resolveDate": "2026-12-12",
+   "regime": "down/high/expanding",
+   "p": 0.3,
+   "rationale": "Strong persistent downtrend, price far below falling 20-day average, deep drawdown, high expanding volatility, and a large reversal day with a sharp intraday low. Continuation is more likely than a bounce. Lessons 2 and 4 and 5 point bearish; lesson 1 suggests slight upward hedge but its conditions (low vol) do not match. Calibration shows DIRECTION downtrend forecasts were too…",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "zmwOB_kDZWYh-jTKi7pKXVOMp4fyip0SOJbQXR50V9c",
+   "committedAt": "2026-12-06T07:41:29.261Z"
+  },
+  {
+   "questionId": "DIRECTION-ETH-2026-12-05",
+   "symbol": "ETH",
+   "assetCode": "Asset C",
+   "type": "DIRECTION",
+   "decisionDate": "2026-12-05",
+   "resolveDate": "2026-12-12",
+   "regime": "down/high/expanding",
+   "p": 0.3,
+   "rationale": "Strong downtrend, price far below falling 20-day average, deep drawdown, high and expanding volatility, and a large reversal day. Bounces tend to fade, so continuation lower is more likely. Lessons 2 and 4 apply; lesson 2 is the strongest match. Calibration shows past DIRECTION forecasts in this regime were too high.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "HTnId68y-VD6WRYKlbvflVtxVMq0qHxl3Ku7revtNqk",
+   "committedAt": "2026-12-06T07:41:26.535Z"
+  },
+  {
+   "questionId": "DIRECTION-SOL-2026-12-05",
+   "symbol": "SOL",
+   "assetCode": "Asset D",
+   "type": "DIRECTION",
+   "decisionDate": "2026-12-05",
+   "resolveDate": "2026-12-12",
+   "regime": "down/high/expanding",
+   "p": 0.3,
+   "rationale": "Strong downtrend, high and expanding volatility, deep drawdown, price far below falling 20-day average, and a large reversal day. Lessons 2, 4, 5 point bearish; lesson 1 (low vol) does not match. Calibration shows overforecasting in this regime, so I lean lower than 0.5.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "2hpi_uQWa_wwMOFePzDV9H7ugMjLHxoJpc0Mv2mK0Dw",
+   "committedAt": "2026-12-06T07:42:01.546Z"
+  },
+  {
    "questionId": "DIRECTION-SUI-2026-12-05",
    "symbol": "SUI",
    "assetCode": "Asset B",
@@ -1240,6 +1037,209 @@
    ],
    "blobId": "_Y4_f9MisibJYSP2VFdhrzDfrSPH8_EwEhNfmxCzSII",
    "committedAt": "2026-12-06T07:42:21.671Z"
+  },
+  {
+   "questionId": "DIRECTION-BTC-2026-12-06",
+   "symbol": "BTC",
+   "assetCode": "Asset A",
+   "type": "DIRECTION",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "regime": "down/high/expanding",
+   "p": 0.3,
+   "rationale": "Strong downtrend with high, expanding volatility, price far below falling 20-day mean and deep drawdown; prior bounces faded. Lessons 2, 3, 5 apply and lean bearish; calibration shows overforecasting in down-trend direction questions, supporting a lower estimate.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "h0AMVevpiHZfkfWEP7f2PkY1bA5aolibEFYOeIcq-jE",
+   "committedAt": "2026-12-07T08:23:39.044Z"
+  },
+  {
+   "questionId": "DIRECTION-ETH-2026-12-06",
+   "symbol": "ETH",
+   "assetCode": "Asset C",
+   "type": "DIRECTION",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "regime": "down/high/expanding",
+   "p": 0.3,
+   "rationale": "Strong downtrend, price far below falling 20-day average, deep drawdown, high expanding volatility, and a large day-0 range with close near lows suggest continuation. Lessons favor bearish lean; calibration shows past DIRECTION forecasts in this regime were too high, so I go below 0.5.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "3PLitd8nh8Qw1PdwGQe_Ov1AopOXHpY3Fjm-PG16X3M",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "Sc_RUjyySZvUy_2qqakPvmGLut1Ats1dO5hgsO-0uPo",
+   "committedAt": "2026-12-07T08:23:40.331Z"
+  },
+  {
+   "questionId": "BREAKOUT-BTC-2026-12-06",
+   "symbol": "BTC",
+   "assetCode": "Asset A",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "threshold": 0.052,
+   "regime": "down/high/expanding",
+   "p": 0.72,
+   "rationale": "Daily vol30 of 4.1% implies a 7-day sigma near 10.8%, so the 5.2% barrier is about half a sigma and touching either side is likely. I shaded down for the post-capitulation chop pattern in lesson 1, which partly matches on trend, high vol, expanding vol and ret7.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA"
+   ],
+   "recalledBlobIds": [
+    "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+    "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+    "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+    "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "kn4qBEnmaB3IM5Kfb9xLwATdJzST7wsv6H2SowjcKiI",
+   "committedAt": "2026-12-07T08:23:58.668Z"
+  },
+  {
+   "questionId": "BREAKOUT-ETH-2026-12-06",
+   "symbol": "ETH",
+   "assetCode": "Asset C",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "threshold": 0.075,
+   "regime": "down/high/expanding",
+   "p": 0.8,
+   "rationale": "Daily vol30 near 4% implies a 7-day sigma around 10%, so each 7.5% barrier is under one sigma and either touch is likely, especially with intraday highs and lows counted. No lesson's conditions match here (volRatio is 1.59, ret7 is above -15%), so I rely on the volatility estimate and a slight upward nudge for past under-forecasting.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [],
+   "recalledBlobIds": [
+    "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+    "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+    "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+    "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "A72phTt-Co-GsZKC1Z8Qf8osHCbH2YimnxayBJL37XI",
+   "committedAt": "2026-12-07T08:23:59.418Z"
+  },
+  {
+   "questionId": "BREAKOUT-SOL-2026-12-06",
+   "symbol": "SOL",
+   "assetCode": "Asset D",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "threshold": 0.084,
+   "regime": "down/high/expanding",
+   "p": 0.62,
+   "rationale": "Daily vol30 of 4.6% implies roughly 12% sigma over 7 days, so the 8.4% barrier is about 0.7 sigma and reachable on either side. The downside 91.60 sits just below the day 0 intraday low. No lessons match the volRatio and range conditions, so I relied on the calibration gap for breakouts.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [],
+   "recalledBlobIds": [
+    "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+    "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+    "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+    "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "H6nE77lWGVqQVsu0rEBnCHyxT287cbPMC4j-9ZvmSQ0",
+   "committedAt": "2026-12-07T08:24:17.565Z"
+  },
+  {
+   "questionId": "DIRECTION-SOL-2026-12-06",
+   "symbol": "SOL",
+   "assetCode": "Asset D",
+   "type": "DIRECTION",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "regime": "down/high/expanding",
+   "p": 0.3,
+   "rationale": "Strong downtrend with deep drawdown, price well below falling 20-day mean, high and expanding volatility, and a sharp reversal day at day 0 that did not hold. Lessons 2 and 5 favor bearish continuation; lesson 1 (low vol) and 4 (normal vol) do not match. Calibration shows overforecasting in this regime, so I stay well below 0.5.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "4JmluOW3uqoFvjmfvP9pkmuW80ZgdjePnrFF8bcO8PE",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "rqMnERviVsSGqZeBGspX-qnsP9IXk5v0o886Gybz8X4",
+   "committedAt": "2026-12-07T08:24:17.859Z"
+  },
+  {
+   "questionId": "BREAKOUT-SUI-2026-12-06",
+   "symbol": "SUI",
+   "assetCode": "Asset B",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "threshold": 0.11,
+   "regime": "down/high/expanding",
+   "p": 0.57,
+   "rationale": "Daily vol30 of 4.5% implies a 7-day sigma near 12%, so an 11% move touches a barrier roughly half the time or more on either side, and intraday ranges add touch chances. Recent range is narrower than vol30 suggests, so I stay modest. No lesson conditions match, so no adjustment is applied.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [],
+   "recalledBlobIds": [
+    "dQPYj6al45yzMl-Dvn0rufT4Zpkxpp9fwefZdkiS8iQ",
+    "_6aDZB220ZeP6amaD4GT9Q8lZmyXx4FstbiZOGHqOTA",
+    "O_J14H95qeGsWI4ExZo366qKxy5oX5v9yyQIXr6GZfM",
+    "uuqTswe9TVZTVOjXp0FaldX9i6rU_7dhbOXF-ObeomU",
+    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "Sbg-i4b_46By_R_B_aKe2_Hva5RBxdhNEqniYXCC8WA",
+   "committedAt": "2026-12-07T08:24:35.499Z"
+  },
+  {
+   "questionId": "DIRECTION-SUI-2026-12-06",
+   "symbol": "SUI",
+   "assetCode": "Asset B",
+   "type": "DIRECTION",
+   "decisionDate": "2026-12-06",
+   "resolveDate": "2026-12-13",
+   "regime": "down/high/expanding",
+   "p": 0.42,
+   "rationale": "Down trend, high and expanding volatility, price far below a falling 20-day mean, and a deep drawdown all match lesson 4, which favours continuation lower after a sharp reversal day. The lastRange condition for lesson 3 is not met (7.34% vs >8%), so I did not apply it. Starting from about 0.5 and lowering by 0.08 gives 0.42.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "trJEPx6GnrFSSZORKJSmt-9yqUFq1oyKmriHPDbOIvY",
+    "91Cdn69knz737Gidn8e7iRnEq90Lx4strq7CRX6V8P8",
+    "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "ZU1vDPmSsIJDVTU3HjTqHP7wI0aePVY0xXxYMDdMf9c",
+   "committedAt": "2026-12-07T08:24:39.209Z"
   }
  ],
  "resolved": [
@@ -6940,11 +6940,230 @@
    "committedAt": "2026-11-29T07:35:54.580Z",
    "outcome": 0,
    "brier": 0.16000000000000003
+  },
+  {
+   "questionId": "BREAKOUT-BTC-2026-11-29",
+   "symbol": "BTC",
+   "assetCode": "Asset A",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "threshold": 0.053,
+   "regime": "down/low/contracting",
+   "p": 0.45,
+   "rationale": "Vol30 implies about 0.8 sigma to the barrier over 7 days, giving a substantial touch chance. Vol7 and the recent closing range are quiet, implying about 1.6 sigma and a much lower chance. Blending these, with a small upward nudge from the breakout calibration gap, gives about 0.45. No cited lesson's conditions match closely (drawdown, volRatio, or volRegime differ), so…",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [],
+   "recalledBlobIds": [
+    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
+    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
+    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
+    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "Dtifr2YGk2u3ps6Mp1phQhHaCmm_B7lCWNG05ZcQwDI",
+   "committedAt": "2026-11-30T08:32:40.790Z",
+   "outcome": 1,
+   "brier": 0.30250000000000005
+  },
+  {
+   "questionId": "BREAKOUT-ETH-2026-11-29",
+   "symbol": "ETH",
+   "assetCode": "Asset C",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "threshold": 0.077,
+   "regime": "down/low/contracting",
+   "p": 0.6,
+   "rationale": "Barrier is about 0.9 sigma of 7-day vol30 per side, and recent intraday ranges (~4-5%) exceed what vol7 implies. Calibration shows BREAKOUT underforecast in down trends. Lesson 5 matches closely, so I lean above even.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8"
+   ],
+   "recalledBlobIds": [
+    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
+    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
+    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
+    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "Ps2q6hkY__HyXrUX_it6PMLovY_2FFU8KpNTexIMNjE",
+   "committedAt": "2026-11-30T08:32:34.712Z",
+   "outcome": 1,
+   "brier": 0.16000000000000003
+  },
+  {
+   "questionId": "BREAKOUT-SOL-2026-11-29",
+   "symbol": "SOL",
+   "assetCode": "Asset D",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "threshold": 0.085,
+   "regime": "down/low/contracting",
+   "p": 0.38,
+   "rationale": "Vol7 is calm, but vol30 (3.26%) and wide recent daily ranges imply a meaningful chance of touching ±8.5% within 7 days. Base estimate near 0.30, nudged up per the matching drawdown/vol30 lesson and the snapshot's breakout underforecasting.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8"
+   ],
+   "recalledBlobIds": [
+    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
+    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
+    "DGUUvpRp26nwOKBCKsD61bNOHS3KNWJ53fyUr3YDbj8",
+    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "nv5HBt6ZxJt-DtAVP06f7bg4Ho16dLrdA7v5xggKYB0",
+   "committedAt": "2026-11-30T08:32:57.352Z",
+   "outcome": 1,
+   "brier": 0.3844
+  },
+  {
+   "questionId": "BREAKOUT-SUI-2026-11-29",
+   "symbol": "SUI",
+   "assetCode": "Asset B",
+   "type": "BREAKOUT",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "threshold": 0.113,
+   "regime": "down/normal/contracting",
+   "p": 0.5,
+   "rationale": "vol30-based sigma gives roughly 0.5 two-sided touch odds, while vol7 gives about 0.18. Recent highs and lows (111.78 and 89.61) sit near both barriers, and the calibration shows breakout forecasts run too low. Downtrend and contracting vol pull the estimate back toward the middle.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
+    "vXOV4xWGeqrF6CHOsy0OXSm1ii_2RtcFiixzFIpmgLE"
+   ],
+   "recalledBlobIds": [
+    "SxKp5HD4PIlENvSUUlqx3TDnZs_oPTDFmPIclVeH9MQ",
+    "vXOV4xWGeqrF6CHOsy0OXSm1ii_2RtcFiixzFIpmgLE",
+    "cpwm7aRGZyudH0RCyk0CM8GiIjgVjqEsig4QWxDmS2I",
+    "q0k6Bb3MwT5bhfn3oypDgpDxm05eWoHmabLTHgXVoR0",
+    "8ThwMPwVGJENDZnLIJhu1IuFEyV14VJJdTM-OnH-h3I",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "ZoSYzlHsYI0eAGdEeSxBWjrsKo80gQ-GMIVJ72-Mrtg",
+   "committedAt": "2026-11-30T08:33:16.070Z",
+   "outcome": 1,
+   "brier": 0.25
+  },
+  {
+   "questionId": "DIRECTION-BTC-2026-11-29",
+   "symbol": "BTC",
+   "assetCode": "Asset A",
+   "type": "DIRECTION",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "regime": "down/low/contracting",
+   "p": 0.45,
+   "rationale": "Downtrend with deep 30-day drawdown and price below falling 20-day mean suggests mild bearish persistence, but low contracting vol and a flat 7-day return keep it near a coin flip. Lesson 3 applies (downtrend, low vol, smaDist20 below -3%, smaSlope below -2%, drawdown above 10%, ret7 flat), suggesting a lower P(YES) by about 0.06. Calibration shows overforecasting in downtrend DIRECTION,…",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
+    "5LVPebPNLi6Zy52Ka4dUz0KZHvpUKypyWkCVsPT_NpY",
+    "MpxN8winc4s_wujwSpmJe0rS444NpbR9XSRfhNKxFZg",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "EZ1BUEsUu4mD4bO9KfEXOpMu4jT9oRLVxX9NHG0Z9po",
+   "committedAt": "2026-11-30T08:32:14.686Z",
+   "outcome": 0,
+   "brier": 0.2025
+  },
+  {
+   "questionId": "DIRECTION-ETH-2026-11-29",
+   "symbol": "ETH",
+   "assetCode": "Asset C",
+   "type": "DIRECTION",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "regime": "down/low/contracting",
+   "p": 0.45,
+   "rationale": "Downtrend, deep 30-day drawdown, price below falling 20-day mean, volatility contracting with flat ret7 and a wide last range. Mixed signals: persistence favors NO, mean-reversion and compression favor YES. Snapshot shows overforecasting on down-trend direction, so I lean slightly below 0.5.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
+    "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
+    "MpxN8winc4s_wujwSpmJe0rS444NpbR9XSRfhNKxFZg",
+    "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "QrzlinWxrcadYUeXpULEgGKjok5sQ1xVualKOBq7R5I",
+   "committedAt": "2026-11-30T08:32:21.518Z",
+   "outcome": 0,
+   "brier": 0.2025
+  },
+  {
+   "questionId": "DIRECTION-SOL-2026-11-29",
+   "symbol": "SOL",
+   "assetCode": "Asset D",
+   "type": "DIRECTION",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "regime": "down/low/contracting",
+   "p": 0.45,
+   "rationale": "Downtrend with deep 30-day drawdown and price below falling 20-day mean favors continuation, but low contracting vol and a flat 7-day return keep this near a coin flip. Lessons conflict (mean-reversion vs persistence); I tilt slightly bearish. Calibration snapshot shows past DIRECTION forecasts in downtrends were too high, supporting a lower estimate.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [
+    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A"
+   ],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "eu-e_2ipYYfiWb2DWlWmVMufRjcVJj-LwxAnMjVqh8o",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "qaZPZIT14yYTuqjDxOp8wA6G0QvscydevepZhm6B4Lo",
+    "5LVPebPNLi6Zy52Ka4dUz0KZHvpUKypyWkCVsPT_NpY",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "Hsr-16B_Pq7mnzAsqf4c6HiXIWaGtKBKpMdKdI3FpOE",
+   "committedAt": "2026-11-30T08:32:53.691Z",
+   "outcome": 0,
+   "brier": 0.2025
+  },
+  {
+   "questionId": "DIRECTION-SUI-2026-11-29",
+   "symbol": "SUI",
+   "assetCode": "Asset B",
+   "type": "DIRECTION",
+   "decisionDate": "2026-11-29",
+   "resolveDate": "2026-12-06",
+   "regime": "down/normal/contracting",
+   "p": 0.38,
+   "rationale": "Downtrend with normal volatility, price well below its 20-day mean and a deep drawdown. The calibration snapshot shows DIRECTION forecasts in this regime were too high, so I lean below 0.5. No lesson's conditions fully match, since volatility is normal and contracting, not low or stable.",
+   "model": "anthropic/claude-haiku-5.5",
+   "citedBlobIds": [],
+   "recalledBlobIds": [
+    "-rBmSLzFPB29Z5x93pSVHN5t_dph3d2OZp-HWHJ5BOE",
+    "CQKUxu7h-7YdbTnFBi0d1dzReYRTlWHmQ7xuTJStv4A",
+    "9dmkhsKDC53GgyGMkY8JVv9hTfHE-FhtGvMhPqqfT2I",
+    "9LNJFaQu3eC-eGZRccW3ZV4Lgie19iV-y2MFivspfUg",
+    "tRHM4hdxpQb8IQstgjnSHPv3MAeSLTiEk1gyc87DpW4",
+    "vY-hn2I4gphgoQE-WN0QvXcztmTsPue0TskjB1Bmrpc"
+   ],
+   "blobId": "dCp_Nj30YjyruuhuBnF5UHJBqFLJHDsCFl2i731pixU",
+   "committedAt": "2026-11-30T08:33:08.942Z",
+   "outcome": 0,
+   "brier": 0.1444
   }
  ],
  "metrics": {
   "pending": 48,
-  "resolved": 224,
-  "brier": 0.21012187499999996
+  "resolved": 232,
+  "brier": 0.2108452586206896
  }
 }

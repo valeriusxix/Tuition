@@ -3,8 +3,8 @@
  "interval": "1d",
  "source": "tatum:/v4/data/rate/symbol/OHLCV/batch interval=1d",
  "requestedFrom": "2025-08-14",
- "requestedTo": "2026-12-16",
- "updatedAt": "2026-12-17T05:57:43.899Z",
+ "requestedTo": "2026-12-17",
+ "updatedAt": "2026-12-18T05:29:01.945Z",
  "candles": [
   {
    "t": 1755129600000,
@@ -3435,6 +3435,13 @@
    "high": 0.5398,
    "low": 0.5129,
    "close": 0.5275
+  },
+  {
+   "t": 1797465600000,
+   "open": 0.5275,
+   "high": 0.5827,
+   "low": 0.5237,
+   "close": 0.559
   }
  ]
 }

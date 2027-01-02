@@ -24,9 +24,9 @@ Against a plain trailing base rate with no LLM, memory is −0.0053 (0.265 vs 0.
 ## Links
 
 <!-- GENERATED:links -->
-- Demo: https://tuition-jet.vercel.app
+- Demo: https://tuition-cma.pages.dev
 - Video: _to be added_
-- Blog post: https://tuition-jet.vercel.app/blog
+- Blog post: https://tuition-cma.pages.dev/blog
 <!-- /GENERATED:links -->
 
 ## How memory is used
@@ -68,7 +68,7 @@ First run vs rerun, and the bug between them, are described in [docs/METHODOLOGY
 - [x] At least 10 memories: **736**
 - [x] Tatum RPC: the account object is read through Tatum's Sui gateway (`verify`, see `/verify`)
 - [x] Tatum Data API: daily OHLCV candles for BTC, ETH, SOL, SUI
-- [x] Blog post: https://tuition-jet.vercel.app/blog
+- [x] Blog post: https://tuition-cma.pages.dev/blog
 <!-- /GENERATED:requirements -->
 
 ## Mainnet evidence
